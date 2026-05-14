@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Hub | Block Simulator</title>
+    <meta name="description" content="Interactive blockchain mining simulator showing hashing, nonces, and immutability.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decor -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2" style="background: rgba(16, 185, 129, 0.2);"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand">
+                web3hub<span class="dot">.</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="concepts.html" class="nav-link">Concepts</a></li>
+                <li><a href="prices.html" class="nav-link">Live Prices</a></li>
+                <li><a href="simulator.html" class="nav-link">Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header" style="max-width: 900px;">
+            <h1>Blockchain <span style="background: linear-gradient(90deg, #2563eb, #10b981); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Simulator</span></h1>
+            <p>Experience immutability. A block is "valid" if its hash starts with <strong>00</strong>. Click "Mine" to find the right nonce. Notice how changing the data in Block 1 instantly breaks Block 2.</p>
+        </div>
+
+        <div class="simulator-container" id="simulator">
+            
+            <!-- Block 1 -->
+            <div class="glass-panel block-card valid" id="card-1">
+                <div class="block-header">
+                    <h2>Block #1 (Genesis)</h2>
+                    <div class="block-status" id="status-1">Valid</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nonce-1">Nonce</label>
+                    <input type="number" id="nonce-1" class="form-control" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label for="data-1">Block Data</label>
+                    <textarea id="data-1" class="form-control">Alice sends 5 ETH to Bob</textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="prev-1">Previous Hash</label>
+                    <input type="text" id="prev-1" class="form-control" value="0000000000000000000000000000000000000000000000000000000000000000" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label>Current Hash</label>
+                    <div class="hash-display" id="hash-1">Loading...</div>
+                </div>
+
+                <button id="mine-1" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Mine Block 1</button>
+            </div>
+
+            <!-- Chain Link Visual -->
+            <div class="chain-link">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+            </div>
+
+            <!-- Block 2 -->
+            <div class="glass-panel block-card valid" id="card-2">
+                <div class="block-header">
+                    <h2>Block #2</h2>
+                    <div class="block-status" id="status-2">Valid</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nonce-2">Nonce</label>
+                    <input type="number" id="nonce-2" class="form-control" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label for="data-2">Block Data</label>
+                    <textarea id="data-2" class="form-control">Bob sends 2 ETH to Charlie</textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="prev-2">Previous Hash</label>
+                    <input type="text" id="prev-2" class="form-control" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label>Current Hash</label>
+                    <div class="hash-display" id="hash-2">Loading...</div>
+                </div>
+
+                <button id="mine-2" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Mine Block 2</button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="brand">
+                web3hub<span class="dot">.</span>
+            </div>
+            <div class="footer-text">
+                Designed & Built for Web3 Education
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                <a href="#">Batch #2026</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Start block 1 unmined, force the user to click mine, or pre-mine it?
+        // Let's set some default nonces that work for these specific strings so it starts green,
+        // then changing it breaks it.
+        // Actually it's cleaner to let initSimulatorPage handle it and then they can mine it themselves,
+        // but for a WOW factor, let's pre-mine them once on load in the background!
+        
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Since initSimulatorPage is called in script.js on DOMContentLoaded,
+            // we will let it run, then trigger auto-mining once just so it looks perfect.
+            setTimeout(async () => {
+                if(!window.block1.hashEl.textContent.startsWith('00')) {
+                    await window.block1.mine();
+                    await window.block2.mine();
+                }
+            }, 500);
+        });
+    </script>
+</body>
+</html>

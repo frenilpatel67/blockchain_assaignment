@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Hub | Live Prices</title>
+    <meta name="description" content="Live cryptocurrency price dashboard fetching real-time data from CoinGecko.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decor -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand">
+                web3hub<span class="dot">.</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="concepts.html" class="nav-link">Concepts</a></li>
+                <li><a href="prices.html" class="nav-link">Live Prices</a></li>
+                <li><a href="simulator.html" class="nav-link">Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <h1>Live Market <span style="background: linear-gradient(90deg, #2563eb, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Data</span></h1>
+            <p>Real-time cryptocurrency prices powered by the CoinGecko API. Track the market leaders and Layer 2 giants.</p>
+        </div>
+
+        <div class="dashboard">
+            <div class="dashboard-controls">
+                <button id="refresh-btn" class="btn btn-outline">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                    Refresh Data
+                </button>
+            </div>
+
+            <div id="loading-state" class="loading-state">
+                <div class="loader"></div>
+                <p>Fetching live prices from CoinGecko...</p>
+            </div>
+
+            <div id="price-dashboard" class="price-grid" style="display: none;">
+                
+                <!-- Ethereum Card -->
+                <div class="glass-panel price-card">
+                    <div class="coin-header">
+                        <div class="coin-icon" style="color: #627EEA;">⟠</div>
+                        <div class="coin-name">
+                            <h3>Ethereum</h3>
+                            <span>ETH</span>
+                        </div>
+                    </div>
+                    <div class="coin-price" id="eth-price">Loading...</div>
+                    <div class="coin-change" id="eth-change">
+                        <span id="eth-arrow"></span>
+                    </div>
+                </div>
+
+                <!-- Bitcoin Card -->
+                <div class="glass-panel price-card">
+                    <div class="coin-header">
+                        <div class="coin-icon" style="color: #F7931A;">₿</div>
+                        <div class="coin-name">
+                            <h3>Bitcoin</h3>
+                            <span>BTC</span>
+                        </div>
+                    </div>
+                    <div class="coin-price" id="btc-price">Loading...</div>
+                    <div class="coin-change" id="btc-change">
+                        <span id="btc-arrow"></span>
+                    </div>
+                </div>
+
+                <!-- Arbitrum Card -->
+                <div class="glass-panel price-card">
+                    <div class="coin-header">
+                        <div class="coin-icon" style="color: #28A0F0; font-weight: bold;">A</div>
+                        <div class="coin-name">
+                            <h3>Arbitrum</h3>
+                            <span>ARB</span>
+                        </div>
+                    </div>
+                    <div class="coin-price" id="arb-price">Loading...</div>
+                    <div class="coin-change" id="arb-change">
+                        <span id="arb-arrow"></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="brand">
+                web3hub<span class="dot">.</span>
+            </div>
+            <div class="footer-text">
+                Designed & Built for Web3 Education
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                <a href="#">Batch #2026</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

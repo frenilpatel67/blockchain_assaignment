@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Hub | Arbitrum & Layer 2</title>
+    <meta name="description" content="Learn about Web3, Layer 2 scaling with Arbitrum, live crypto prices, and blockchain mechanics.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decor -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand">
+                web3hub<span class="dot">.</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="concepts.html" class="nav-link">Concepts</a></li>
+                <li><a href="prices.html" class="nav-link">Live Prices</a></li>
+                <li><a href="simulator.html" class="nav-link">Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">Layer 2 Scaling</div>
+                <h1>Welcome to the Future of <span style="background: linear-gradient(90deg, #2563eb, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Ethereum</span></h1>
+                <p class="hero-text">
+                    Ethereum is secure and decentralized, but it can be slow and expensive. Enter <strong>Arbitrum</strong>—a Layer 2 solution that processes transactions off-chain for lightning speed and low costs, while borrowing Ethereum's base layer security.
+                </p>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="concepts.html" class="btn btn-primary">Learn Concepts</a>
+                    <a href="simulator.html" class="btn btn-outline">Try Simulator</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Abstract 3D/Glass representation of layers -->
+                <div class="glass-panel" style="width: 300px; height: 350px; position: relative; padding: 2rem; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+                    <div style="width: 100px; height: 100px; background: linear-gradient(135deg, #06b6d4, #3b82f6); border-radius: 20px; margin-bottom: 1.5rem; transform: rotate(45deg); box-shadow: 0 10px 30px rgba(6, 182, 212, 0.3); display: flex; align-items: center; justify-content: center;">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="white" style="transform: rotate(-45deg)"><polygon points="12 2 2 22 22 22"></polygon></svg>
+                    </div>
+                    <h3 style="margin-bottom: 0.5rem;">Arbitrum Network</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 1rem;">Optimistic Rollup</p>
+                    <div style="width: 100%; height: 2px; background: rgba(37, 99, 235, 0.2); margin: 1rem 0;"></div>
+                    <p style="font-size: 0.8rem; font-weight: 600; color: var(--primary-blue);">Ethereum Mainnet Security</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section style="margin-top: 6rem;">
+            <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <h2>Why Do We Need Layer 2?</h2>
+                <p>As more people use Ethereum, the network gets congested, leading to high "gas fees." Arbitrum solves this by rolling up thousands of transactions into one before submitting them to the mainnet.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="glass-panel feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Blazing Fast</h3>
+                    <p>Transactions on Arbitrum confirm almost instantly compared to the 12-second block time on Ethereum mainnet.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass-panel feature-card">
+                    <div class="feature-icon">💸</div>
+                    <h3>Low Cost</h3>
+                    <p>By batching transactions off-chain, Arbitrum reduces user gas fees by up to 10-50x compared to standard Ethereum transfers.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass-panel feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Ethereum Security</h3>
+                    <p>Arbitrum doesn't sacrifice security for speed. It uses "Optimistic Rollups" to inherit the battle-tested security of Ethereum Layer 1.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="brand">
+                web3hub<span class="dot">.</span>
+            </div>
+            <div class="footer-text">
+                Designed & Built for Web3 Education
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                <a href="#">Batch #2026</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

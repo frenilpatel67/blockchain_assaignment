@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Hub | Concepts</title>
+    <meta name="description" content="Core Web3 concepts explained: Web2 vs Web3, Ethereum vs Bitcoin, and more.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Decor -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand">
+                web3hub<span class="dot">.</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="concepts.html" class="nav-link">Concepts</a></li>
+                <li><a href="prices.html" class="nav-link">Live Prices</a></li>
+                <li><a href="simulator.html" class="nav-link">Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <h1>Core <span style="background: linear-gradient(90deg, #2563eb, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Concepts</span></h1>
+            <p>Understanding the transition to a decentralized web requires breaking down the fundamental differences between old models and new paradigms. Explore these visual comparisons.</p>
+        </div>
+
+        <div class="concepts-grid">
+            
+            <!-- Concept 1: Web2 vs Web3 -->
+            <div class="glass-panel concept-card">
+                <div class="concept-side">
+                    <h3>🌐 Web2</h3>
+                    <p><strong>Centralized:</strong> Data and servers are owned and controlled by large corporations (e.g., Google, Meta).</p>
+                    <p><strong>Monetization:</strong> Users are the product; platforms monetize user data through targeted advertising.</p>
+                    <p><strong>Identity:</strong> You need an email, password, and separate account for every service.</p>
+                </div>
+                <div class="concept-vs">VS</div>
+                <div class="concept-side">
+                    <h3>🚀 Web3</h3>
+                    <p><strong>Decentralized:</strong> Infrastructure runs on distributed networks (blockchains) without a single point of failure.</p>
+                    <p><strong>Ownership:</strong> Users own their data and digital assets directly through self-custodial wallets.</p>
+                    <p><strong>Identity:</strong> A single wallet address (like an ENS name) acts as your login everywhere.</p>
+                </div>
+            </div>
+
+            <!-- Concept 2: Bitcoin vs Ethereum -->
+            <div class="glass-panel concept-card">
+                <div class="concept-side">
+                    <h3>₿ Bitcoin</h3>
+                    <p><strong>Purpose:</strong> Designed primarily as a decentralized digital store of value and peer-to-peer currency.</p>
+                    <p><strong>Programmability:</strong> Very limited. Scripts are simple and intentionally restricted to ensure absolute security.</p>
+                    <p><strong>Nickname:</strong> "Digital Gold."</p>
+                </div>
+                <div class="concept-vs">VS</div>
+                <div class="concept-side">
+                    <h3>⟠ Ethereum</h3>
+                    <p><strong>Purpose:</strong> Designed as a global, decentralized computing platform to run smart contracts and applications.</p>
+                    <p><strong>Programmability:</strong> Turing-complete. Developers can build complex decentralized apps (dApps) and tokens.</p>
+                    <p><strong>Nickname:</strong> "The World Computer."</p>
+                </div>
+            </div>
+
+            <!-- Concept 3: Public vs Private Key -->
+            <div class="glass-panel concept-card">
+                <div class="concept-side">
+                    <h3>🔓 Public Key</h3>
+                    <p><strong>Function:</strong> Like your bank account number. It's safe to share with anyone.</p>
+                    <p><strong>Usage:</strong> People use your public key (often hashed into an address) to send you cryptocurrency or NFTs.</p>
+                    <p><strong>Visibility:</strong> Visible on public block explorers (like Etherscan) to trace transaction history.</p>
+                </div>
+                <div class="concept-vs">VS</div>
+                <div class="concept-side">
+                    <h3>🔐 Private Key</h3>
+                    <p><strong>Function:</strong> Like your ATM PIN or digital signature. <strong>Never</strong> share this with anyone.</p>
+                    <p><strong>Usage:</strong> Used to sign transactions and prove ownership of the assets associated with your public key.</p>
+                    <p><strong>Visibility:</strong> Must be kept entirely secret. If someone gets your private key, they own your assets.</p>
+                </div>
+            </div>
+
+            <!-- Concept 4: Blockchain vs Traditional Database -->
+            <div class="glass-panel concept-card">
+                <div class="concept-side">
+                    <h3>🗄️ Traditional Database</h3>
+                    <p><strong>Architecture:</strong> Client-Server model. A central administrator has full control over the database.</p>
+                    <p><strong>Data Mutation:</strong> Admins can easily Create, Read, Update, and Delete (CRUD) records at any time.</p>
+                    <p><strong>Trust:</strong> You must trust the central authority not to alter or corrupt the data.</p>
+                </div>
+                <div class="concept-vs">VS</div>
+                <div class="concept-side">
+                    <h3>⛓️ Blockchain</h3>
+                    <p><strong>Architecture:</strong> Peer-to-Peer network. Thousands of nodes verify and store the exact same data.</p>
+                    <p><strong>Data Mutation:</strong> Append-only. Once a block is mined and added, data cannot be easily altered or deleted (Immutability).</p>
+                    <p><strong>Trust:</strong> Trustless. Cryptography and consensus mechanisms replace the need to trust humans.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="brand">
+                web3hub<span class="dot">.</span>
+            </div>
+            <div class="footer-text">
+                Designed & Built for Web3 Education
+            </div>
+            <div class="footer-links">
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                <a href="#">Batch #2026</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
